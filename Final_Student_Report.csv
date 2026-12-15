@@ -1,0 +1,11 @@
+Student_ID,Name,Department,Maths,Python,English,Total,Average,Result
+101,Arun,CS,85,90,80,255,85.0,Pass
+102,Priya,IT,90,85,88,263,87.67,Pass
+103,Jerline,CS,78,82,85,245,81.67,Pass
+104,David,IT,65,70,72,207,69.0,Pass
+105,Kavya,CS,92,95,90,277,92.33,Pass
+106,Rahul,IT,70,75,78,223,74.33,Pass
+107,Sneha,CS,88,89,92,269,89.67,Pass
+108,John,IT,55,60,65,180,60.0,Pass
+109,Divya,CS,95,98,94,287,95.67,Pass
+110,Karthik,IT,80,84,82,246,82.0,Pass
